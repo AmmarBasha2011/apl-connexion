@@ -1,0 +1,18 @@
+{
+  "name": "connexion",
+  "version": "1.0.0",
+  "title": "مكتبة connexion للغة APL",
+  "description": "واجهات OpenAPI. كلمات عربية للغة APL تلف حزمة connexion.",
+  "entry": "connexion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "connexion"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "connexion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-connexion"
+}
